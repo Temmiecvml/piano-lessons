@@ -14,11 +14,11 @@ export default function CurriculumPage() {
           <PrintButton />
         </div>
       </section>
-      <section className="grid">
+      <section className="curriculum-grid">
         {curriculum.map((week) => (
-          <article className="card stack" key={week.id}>
+          <article className="card curriculum-card" key={week.id}>
             <span className="pill">Week {week.id}</span>
-            <h2>{week.title}</h2>
+            <h3>{week.title}</h3>
             <p>{week.goal}</p>
             <Link className="button secondary" href={`/week/${week.id}`}>
               Open weekly module
