@@ -1,12 +1,6 @@
 import Link from "next/link";
 import { ProgressDashboard } from "@/components/ProgressDashboard";
-import {
-  buildRequirements,
-  deploymentInstruction,
-  homeContent,
-  migrationChecklist,
-  targetSongs
-} from "@/data";
+import { homeContent, targetSongs } from "@/data";
 
 export default function HomePage() {
   return (
@@ -50,28 +44,6 @@ export default function HomePage() {
         </article>
       </section>
       <ProgressDashboard />
-      <section className="section grid">
-        <article className="card">
-          <h2>Migration checklist</h2>
-          <ul className="list">
-            {migrationChecklist.map((item) => (
-              <li key={item.section}>{item.section}: {item.status}</li>
-            ))}
-          </ul>
-        </article>
-        <article className="card">
-          <h2>Build requirements</h2>
-          <ul className="list">
-            {buildRequirements.map((item) => <li key={item}>{item}</li>)}
-          </ul>
-        </article>
-        <article className="card">
-          <h2>Deployment instruction</h2>
-          <ul className="list">
-            {deploymentInstruction.map((item) => <li key={item}>{item}</li>)}
-          </ul>
-        </article>
-      </section>
     </div>
   );
 }
