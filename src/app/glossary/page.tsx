@@ -6,10 +6,10 @@ export default function GlossaryPage() {
       <section className="card stack">
         <h1>Glossary of terms</h1>
       </section>
-      <section className="grid">
+      <section className="glossary-grid">
         {glossary.map((term) => (
-          <article className="card" key={term}>
-            <h2>{term}</h2>
+          <article className="card glossary-card" key={term}>
+            <h3>{term}</h3>
           </article>
         ))}
       </section>

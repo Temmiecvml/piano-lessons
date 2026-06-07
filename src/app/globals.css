@@ -184,6 +184,12 @@ button.gold {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
+.glossary-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
 .card {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -224,6 +230,18 @@ button.gold {
   justify-self: start;
   min-height: 36px;
   padding: 8px 10px;
+}
+
+.glossary-card {
+  align-items: center;
+  display: flex;
+  min-height: 72px;
+  padding: 14px 16px;
+}
+
+.glossary-card h3 {
+  font-size: 1rem;
+  line-height: 1.22;
 }
 
 .list {
